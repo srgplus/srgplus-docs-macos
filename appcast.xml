@@ -6,6 +6,17 @@
     <description>Updates of SRG+ Docs for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.7.4 (202612081927)</title>
+      <pubDate>Tue, 08 Dec 2026 19:29:24 +0000</pubDate>
+      <sparkle:version>202612081927</sparkle:version>
+      <sparkle:shortVersionString>0.7.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Apps switcher: open any SRG+ app from the sidebar, or press ⇧⌘A.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-docs-macos/releases/latest/download/SRG-Plus-Docs.dmg" type="application/octet-stream" sparkle:edSignature="L9sbYnY1NJ93qgzMT7xl2aFKiPeaYkqCil3xUFEPyvS+zA6xbNeIg4jtB1EQsR6yRrPnSX8aYBFX5EtSR5Q6Ag==" length="7631031" />
+    </item>
+    <item>
       <title>0.7.4 (202612080958)</title>
       <pubDate>Tue, 08 Dec 2026 10:00:33 +0000</pubDate>
       <sparkle:version>202612080958</sparkle:version>
